@@ -156,6 +156,9 @@ npm run dev
 # Run fast code linting via Oxlint
 npm run lint
 
+# Run unit and component tests
+npm test
+
 # Compile TypeScript and generate optimized production bundle
 npm run build
 
