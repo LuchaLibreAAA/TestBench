@@ -32,7 +32,7 @@
   - **Timer & Attempt Resiliency**: Absolute timestamp `endsAt` drift-proof countdown, automatic background autosave in IndexedDB (`Dexie`), and in-progress attempt resumption.
   - **Granular Scorecards & Analytics**: Custom section attempt limit handling, rushed guess detection (`<10s`), weak-topic insights, and 1-click **Retry Wrong & Skipped** practice tests.
 - **Core platform highlights:**
-  - Full catalog of **11 Official Papers** across **JEE Main**, **NEET UG**, and **WB Primary TET** with 1,680+ cropped diagrams and options.
+  - Full catalog of **11 official papers** across **JEE Main**, **NEET UG**, and **WB Primary TET**, covering **1,695 question entries** (1,605 counted after section attempt limits) with question and option image assets.
   - Official NTA **5-State Question Palette** (`Not Visited`, `Not Answered`, `Answered`, `Marked for Review`, `Answered & Marked`).
   - Strict marking engine supporting single-choice, multiple-choice (partial scoring), numeric keypad, and true/false questions.
   - 100% offline-first execution: runs entirely within your browser with zero network lag or tracking.
@@ -73,7 +73,7 @@
 
 ## 📚 Built-in Official Papers Catalog
 
-TestBench ships with **11 complete, officially validated question papers** (1,515 total questions) across three major competitive examination boards:
+TestBench ships with **11 complete, officially validated question papers** (1,695 question entries; 1,605 counted after section attempt limits) across three major competitive examination boards:
 
 | Exam | Year | Paper / Session | Questions | Duration | Max Marks | Languages |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
