@@ -179,6 +179,12 @@ uvicorn backend.app.main:app --reload --port 8000
 python -m pytest backend/tests -v
 ```
 
+To load extracted Q&A datasets into the backend, run the seeder from the repository root. It discovers `qna_database.json` files under the given directory:
+
+```bash
+python -m backend.scripts.seed --dir dist/qna
+```
+
 ### 3. Cloud Deployment (Render)
 Deploy directly to Render with one click via `render.yaml`. The static web application is hosted with fast global CDN delivery, while all student data stays private within their browser storage.
 
