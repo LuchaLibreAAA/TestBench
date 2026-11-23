@@ -198,6 +198,16 @@ Deploy directly to Render with one click via `render.yaml`. The static web appli
 
 ---
 
+## 📖 Further Reading
+
+- [Architecture overview](architecture.md)
+- [Implementation notes](implementation.md)
+- [Frontend guide](testbench/README.md)
+- [Backend API guide](backend/README.md)
+- [Subject-wise catalog](subjectwise.md)
+
+---
+
 ## 📄 License
 
 Distributed under the **MIT License**.
