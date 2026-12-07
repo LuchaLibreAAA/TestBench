@@ -210,4 +210,4 @@ Deploy directly to Render with one click via `render.yaml`. The static web appli
 
 ## 📄 License
 
-Distributed under the **MIT License**.
+Distributed under the **MIT License**
