@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="testbench/public/icon.png" alt="TestBench Logo" width="84" />
+<img src="testbench/public/icon.png" alt="TestBench Logo" width="85" />
 
 # 🎯 TestBench `v0.1.02`
 
